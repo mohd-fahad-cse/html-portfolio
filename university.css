@@ -1,0 +1,38 @@
+body  {
+    background-color: #f0f8ff;
+}
+
+h1  {
+    background-color: darkblue;
+    color:white;
+    text-align: centre;
+    padding: 20px;
+}
+
+h2  {
+    color: darkred;
+}
+
+p  {
+    font-size: 18px;
+    color: black;
+    margin: 20px;
+}
+
+a  {
+    color: darkblue;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+a:hover {
+    color: red;
+}
+
+img  {
+    width: 250px;
+    height: 180px;
+    boder-radius: 10px;
+    border: 3px solid darkblue;
+}
